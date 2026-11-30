@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Celularity Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;500;600;700;800&amp;family=Arimo:wght@400;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Celularity Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/celularity-ir-concept/
+  Styled from the company's own CORPORATE website (https://celularity.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage:
+    1 video hero -> 2 feature cards -> 3 facility module (dark) -> 4 violet band.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Celularity Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-vhero" data-index="0">
+      <!-- Module: homepage video hero (Website-Home-Background.mp4, frame at 5 s) under its grey shade, the site's
+           light + bold uppercase Montserrat headline (the company's tagline) and white intro.
+           Facts: 10-Q Q2 2026 business description (not the site's stale biomaterials copy). -->
+      <img class="d-photo" src="assets/slide-1.jpg" alt="Company video still: placental cells">
+      <div class="vh-copy">
+        <h2><span class="lt">Turning</span> Nature&rsquo;s Miracle <span class="lt">into</span> Medical Breakthroughs</h2>
+        <p class="vh-tag">The company&rsquo;s tagline</p>
+        <p class="vh-desc"><b>Celularity Inc.</b> (NASDAQ: CELU) is a regenerative and cellular medicine company developing <span class="nw">off-the-shelf</span> allogeneic cell therapies derived from the postpartum placenta.</p>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Cenplacel-L -->
+    <section class="slide m-cards" data-index="1">
+      <!-- Module: the three white feature cards under the homepage hero (line icon, violet uppercase title,
+           violet subtitle, small dark body). Facts: release Jun 4, 2026; deck Feb 2025 (233 subjects);
+           10-Q related-party note (Fountain Life). -->
+      <p class="eyebrow">Lead cell therapy</p>
+      <h2>Cenplacel-L, <b>now available to Florida physicians</b></h2>
+      <div class="fcards">
+        <div class="fcard">
+          <span class="ficon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="3"/><circle cx="17" cy="7.5" r="1"/></svg></span>
+          <div><h3>Investigational use</h3><p class="fsub">Since June 2026</p><p class="fbody">Licensed Florida physicians, under the state&rsquo;s 2025 <span class="nw">cell-therapy</span> law. Not <span class="nw">FDA-approved.</span></p></div>
+        </div>
+        <div class="fcard">
+          <span class="ficon"><svg viewBox="0 0 24 24"><path d="M4 20h16M7 17v-5M12 17V7M17 17v-8"/></svg></span>
+          <div><h3>Clinical dataset</h3><p class="fsub">233 subjects</p><p class="fbody">In 6 <span class="nw">placebo-controlled</span> trials of its MLASCs (company deck, Feb 2025).</p></div>
+        </div>
+        <div class="fcard">
+          <span class="ficon"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.2"/><circle cx="18" cy="18" r="2.2"/><path d="M8 6h6a4 4 0 0 1 0 8h-4a4 4 0 0 0 0 8"/></svg></span>
+          <div><h3>First channel</h3><p class="fsub">Fountain Life&rsquo;s network</p><p class="fbody">A related party: the CEO and a director are among its founding partners.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3 — Manufacturing -->
+    <section class="slide m-facility" data-index="2">
+      <!-- Module: homepage "Cellular Medicine Manufacturing / The Process is the Product" (Celularity-Inc-Headquarters.jpg
+           on black, small grey eyebrow, white Montserrat title, bold white lead, bullets, white pill button).
+           Facts: 10-Q (147,215 sq ft); release Aug 27, 2026 (suites); releases Aug 27 and Oct 29, 2026 (partners). -->
+      <img class="fac-photo" src="assets/slide-3.jpg" alt="Celularity headquarters and plant, Florham Park, New Jersey, at night">
+      <div class="fac-copy">
+        <p class="fac-eyebrow">Cellular medicine manufacturing</p>
+        <h2>The Process is the Product</h2>
+        <ul class="fac-list">
+          <li>147,215 sq ft <span class="nw">purpose-built</span> plant in Florham Park, NJ</li>
+          <li>Nine Grade C/ISO&nbsp;7 and six Grade D/ISO&nbsp;8 suites</li>
+          <li>Now manufacturing for MuseCell (Aug&nbsp;2026) and Vesalius Longevity Labs (Oct&nbsp;2026)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — Results -->
+    <section class="slide m-vband" data-index="3">
+      <!-- Module: the homepage's violet gradient band (#7650a1 to #574097, white Montserrat/Poppins copy, centred),
+           with the newsroom's spaced uppercase eyebrow. Facts: 10-Q Q2 2026 segment note. -->
+      <p class="band-eyebrow">Results &middot; Form 10-Q</p>
+      <h2><b>Cell Therapy revenue</b> up 76% in the second quarter of 2026</h2>
+      <div class="band-stats">
+        <div><b>$1.34M</b><span>Q2 2026<br>vs $0.76M in Q2 2025</span></div>
+        <div><b>$1.83M</b><span>First half 2026<br>vs $1.02M in 2025</span></div>
+      </div>
+      <p class="band-note">Cell Therapy segment net revenues, Form 10-Q for the quarter ended June&nbsp;30, 2026.</p>
+    </section>
+
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.png" alt="Celularity Inc." width="112" height="20">
+    <span id="ticker">NASDAQ:&nbsp;CELU</span>
+  </header>
+
+  <!-- Slider controls: round violet buttons, like the homepage video's PAUSE control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Cenplacel-L"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Manufacturing"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: Cell Therapy revenue"></button>
+    </div>
+
+    <!-- The corporate site's violet pill button ("COMPANY PIPELINE"): white bold uppercase label, round arrow badge -->
+    <a href="#" id="cta">
+      <span>Investor Relations</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Cenplacel-L is investigational and not FDA-approved. Figures from the Q2 2026 Form 10-Q. Forward-looking statements, including on cell-therapy availability and regulation, and manufacturing collaborations. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
